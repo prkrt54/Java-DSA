@@ -16,5 +16,14 @@ public class Sum_of_digits_in_given_number {
             n = sum;
         }
         System.out.println(n);
+
+        //another approach
+        if(n == 0){
+            System.out.println(0);
+        }
+        if(n % 9 == 0){
+            System.out.println(9);
+        }
+        System.out.println(n % 9);
     }
 }
